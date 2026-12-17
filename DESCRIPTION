@@ -1,8 +1,8 @@
 Package: loadflex
 Type: Package
 Title: Models and Tools for Watershed Flux Estimates
-Version: 1.9.4
-Date: 2026-10-13
+Version: 1.9.5
+Date: 2026-12-17
 Authors@R: c(
     person("Alison P.", "Appling", , "aappling@usgs.gov", c("aut", "cre")),
     person("Miguel C.", "Leon", , , "aut"),
@@ -51,7 +51,7 @@ Remotes:
     git::https://code.usgs.gov/water/analysis-tools/smwrStats.git,
     USGS-R/rloadest,
     DOI-USGS/EGRET,
-    appling/unitted
+    appling/unitted@0585684dad309ee3ce4239b38366cba5631be18c
 LazyData: true
 License: CC0
 URL: https://github.com/DOI-USGS/loadflex, http://doi-usgs.github.io/loadflex/

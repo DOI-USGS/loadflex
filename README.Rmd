@@ -44,7 +44,7 @@ remotes::install_gitlab("water/analysis-tools/smwrGraphs", host = "code.usgs.gov
 remotes::install_gitlab("water/analysis-tools/smwrStats", host = "code.usgs.gov") # needs compilation
 remotes::install_gitlab("water/analysis-tools/smwrQW", host = "code.usgs.gov")    # needs compilation
 remotes::install_github("USGS-R/rloadest")  # needs compilation
-remotes::install_github("appling/unitted")
+remotes::install_github("appling/unitted@0585684dad309ee3ce4239b38366cba5631be18c")
 remotes::install_github("DOI-USGS/EGRET")
 remotes::install_github("DOI-USGS/loadflex", build_vignettes=TRUE)
 ```
