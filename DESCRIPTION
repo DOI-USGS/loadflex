@@ -51,7 +51,7 @@ Remotes:
     git::https://code.usgs.gov/water/analysis-tools/smwrStats.git,
     USGS-R/rloadest,
     DOI-USGS/EGRET,
-    appling/unitted
+    appling/unitted@0585684dad309ee3ce4239b38366cba5631be18c
 LazyData: true
 License: CC0
 URL: https://github.com/DOI-USGS/loadflex, http://doi-usgs.github.io/loadflex/
